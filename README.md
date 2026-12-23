@@ -9,9 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=syedalaiba29&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" />
-  </a>
+  <img src="https://github-profile-trophy.vercel.app/?username=syedalaiba29&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -95,10 +93,12 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=syedalaiba29&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution Activity Graph" />
 </p>
 
-## 📅 Contribution Calendar
+---
+
+## 🐍 Watch My Contributions Get Eaten!
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/8B5CF6/syedalaiba29" alt="GitHub Contribution Calendar" width="100%" />
+  <img src="https://raw.githubusercontent.com/syedalaiba29/syedalaiba29/output/github-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 </p>
 
 ---
@@ -120,14 +120,7 @@
   </a>
 </p>
 
----
-
 <h3 align="center">✨ Building the Future, One Intelligent Solution at a Time.</h3>
 
-<p align="center">
-  Thanks for visiting my profile! 💜
-</p>
+<p align="center">Thanks for visiting my profile! 💜</p>
 
-\</p>
-
-\<p align="center">Thanks for visiting my profile! 💜\</p>
